@@ -4,7 +4,7 @@ This is a brain dump for ideas in a game called brick rigs you don't need to hav
 
 At the moment we have 2 requests from other people and can take more I can do most cars, helicopters ,tanks, planes and boats in about 2-3 weeks at most 
 
-Please do remember that your request may not be honored due to time, issues with the build etc. 
+Please do remember that your request may not be honored due to time, issues with the build etc. My GMAIL IS DAVIDHATWELL61@GMAIL.COM
 =========================================================================================================================================================
 ***
 
